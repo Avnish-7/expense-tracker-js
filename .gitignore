@@ -1,0 +1,22 @@
+# macOS system files
+.DS_Store
+
+# Windows image cache files
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Node modules (just in case you add npm later)
+node_modules/
+
+# Logs
+logs
+*.log
+npm-debug.log*
